@@ -1,0 +1,10 @@
+syntax = "proto3";
+package com.example.proto;
+
+option java_multiple_files = true;
+option java_package = "com.example.proto";
+option java_outer_classname = "MessageOuterClass";
+
+message Message {
+  string text = 1;
+}

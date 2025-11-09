@@ -1,0 +1,9 @@
+hibernate:
+  jdbc:
+    driver: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5432/<your_database>
+    user: <db_user>
+    password: <db_password>
+  dialect: org.hibernate.dialect.PostgreSQLDialect
+  hbm2ddl: update
+  show_sql: true
